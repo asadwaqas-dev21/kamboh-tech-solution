@@ -60,7 +60,13 @@ const services = [
   },
 ];
 
-export default function ServicesSection() {
+interface ServicesSectionProps {
+  limit?: number;
+}
+
+export default function ServicesSection({ limit }: ServicesSectionProps = {}) {
+  const displayedServices = limit ? services.slice(0, limit) : services;
+
   return (
     <section id="services" className="relative py-24 bg-[#fafafa]">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
@@ -85,7 +91,7 @@ export default function ServicesSection() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
-          {services.map((service, index) => (
+          {displayedServices.map((service, index) => (
             <motion.div
               key={service.id}
               initial={{ opacity: 0, y: 20 }}
@@ -114,6 +120,18 @@ export default function ServicesSection() {
             </motion.div>
           ))}
         </div>
+
+        {limit && limit < services.length && (
+          <div className="mt-16 text-center">
+            <a 
+              href="/services" 
+              className="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-white border border-gray-200 text-gray-900 font-bold hover:border-[#0ea5e9] hover:text-[#0ea5e9] hover:shadow-md transition-all duration-300"
+            >
+              View All Services
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+          </div>
+        )}
       </div>
     </section>
   );

@@ -28,7 +28,8 @@ export default function Navbar() {
         {/* Centered links — absolute so they're dead center regardless of logo/CTA width */}
         <ul className="hidden md:flex items-center gap-8 absolute left-1/2 -translate-x-1/2">
           <li><a href="/" className={`text-sm font-medium link-hover ${pathname === '/' ? 'text-[var(--brand-primary)]' : 'text-gray-600'}`}>Home</a></li>
-          <li><a href="/#services" className="text-sm font-medium text-gray-600 link-hover">Services</a></li>
+          <li><a href="/about" className={`text-sm font-medium link-hover ${pathname === '/about' ? 'text-[var(--brand-primary)]' : 'text-gray-600'}`}>About</a></li>
+          <li><a href="/services" className={`text-sm font-medium link-hover ${pathname === '/services' ? 'text-[var(--brand-primary)]' : 'text-gray-600'}`}>Services</a></li>
           <li><a href="/contact" className={`text-sm font-medium link-hover ${pathname === '/contact' ? 'text-[var(--brand-primary)]' : 'text-gray-600'}`}>Contact</a></li>
         </ul>
 
@@ -51,7 +52,8 @@ export default function Navbar() {
       {open && (
         <div className="md:hidden bg-white border-t border-gray-100 px-6 py-6 flex flex-col gap-4">
           <a href="/" onClick={() => setOpen(false)} className={`font-medium link-hover ${pathname === '/' ? 'text-[var(--brand-primary)]' : 'text-gray-600'}`}>Home</a>
-          <a href="/#services" onClick={() => setOpen(false)} className="text-gray-600 font-medium link-hover">Services</a>
+          <a href="/about" onClick={() => setOpen(false)} className={`font-medium link-hover ${pathname === '/about' ? 'text-[var(--brand-primary)]' : 'text-gray-600'}`}>About</a>
+          <a href="/services" onClick={() => setOpen(false)} className={`font-medium link-hover ${pathname === '/services' ? 'text-[var(--brand-primary)]' : 'text-gray-600'}`}>Services</a>
           <a href="/contact" onClick={() => setOpen(false)} className={`font-medium link-hover ${pathname === '/contact' ? 'text-[var(--brand-primary)]' : 'text-gray-600'}`}>Contact</a>
           <a
             href="https://calendly.com/sal-growwithnextify/30min"

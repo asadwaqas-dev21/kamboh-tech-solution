@@ -32,7 +32,7 @@ export default function HeroSection() {
         {/* Top Badge */}
         <div className="flex items-center gap-2 px-4 py-1.5 rounded-full border border-[var(--border)] bg-white mb-4 shadow-sm">
           <div className="w-2 h-2 rounded-full bg-[var(--brand-primary)]"></div>
-          <span className="text-xs text-[var(--text-secondary)] font-medium">Trusted by 20+ companies worldwide</span>
+          <span className="text-xs text-[var(--text-secondary)] font-medium">Trusted by 5+ companies worldwide</span>
         </div>
 
         {/* Heading */}

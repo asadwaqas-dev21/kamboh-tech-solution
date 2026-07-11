@@ -15,7 +15,7 @@ export default function Home() {
       <main>
         <HeroSection />
         <StatsSection />
-        <ServicesSection />
+        <ServicesSection limit={6} />
         <FounderSection />
         <ReviewsSection />
         <FAQSection />
