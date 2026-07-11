@@ -16,25 +16,25 @@ export default function ContactPage() {
         {/* Soft Mesh Gradient Background */}
         <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-[#0ea5e9]/10 rounded-full blur-[120px] pointer-events-none mix-blend-multiply translate-x-1/3 -translate-y-1/4" />
         <div className="absolute top-40 left-0 w-[500px] h-[500px] bg-[#38bdf8]/10 rounded-full blur-[100px] pointer-events-none mix-blend-multiply -translate-x-1/3" />
-        
+
         {/* Grid pattern overlay */}
         <div className="absolute inset-0 bg-[linear-gradient(rgba(14,165,233,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(14,165,233,0.03)_1px,transparent_1px)] bg-[size:40px_40px] pointer-events-none" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          
+
           <div className="grid lg:grid-cols-12 gap-16 lg:gap-24 items-start">
-            
+
             {/* Left Column */}
             <div className="lg:col-span-5 pt-4">
               <div className="flex items-center gap-3 text-[#0ea5e9] text-[13px] font-bold tracking-widest uppercase mb-8">
                 <span className="w-8 h-[1px] bg-[#0ea5e9]"></span>
                 // Let&apos;s Build
               </div>
-              
+
               <h1 className="text-4xl md:text-5xl lg:text-[54px] font-extrabold text-gray-900 leading-[1.1] mb-8 tracking-tight">
-                Have a project in<br className="hidden md:block"/> mind? <span className="text-[#0ea5e9]">Let&apos;s make it<br className="hidden md:block"/> real.</span>
+                Have a project in<br className="hidden md:block" /> mind? <span className="text-[#0ea5e9]">Let&apos;s make it<br className="hidden md:block" /> real.</span>
               </h1>
-              
+
               <p className="text-[17px] text-gray-600 leading-relaxed mb-16 max-w-md">
                 Tell us what you&apos;re building or what&apos;s slowing you down. We&apos;ll come back within one business day with a clear, no-pressure plan.
               </p>
