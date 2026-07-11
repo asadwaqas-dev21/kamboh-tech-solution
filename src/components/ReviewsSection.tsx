@@ -50,16 +50,29 @@ export default function ReviewsSection() {
   const loop = [...reviews, ...reviews];
 
   return (
-    <section id="reviews" className="relative py-12 bg-[#fafcff] overflow-hidden">
-      <div className="max-w-7xl mx-auto px-6 mb-12 text-center">
+    <section id="reviews" className="relative py-24 bg-white overflow-hidden">
+      {/* Decorative Background Elements */}
+      <div className="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-gray-200 to-transparent"></div>
+      <div className="absolute -left-40 top-40 w-96 h-96 bg-[#0ea5e9]/10 rounded-full blur-3xl pointer-events-none opacity-50"></div>
+      <div className="absolute -right-40 bottom-40 w-96 h-96 bg-[#0ea5e9]/10 rounded-full blur-3xl pointer-events-none opacity-50"></div>
 
-
+      <div className="max-w-7xl mx-auto px-6 mb-16 text-center relative z-10">
+        <motion.div 
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          className="flex items-center justify-center gap-3 text-[#0ea5e9] text-[13px] font-bold tracking-widest uppercase mb-4"
+        >
+          <span className="w-8 h-[1px] bg-[#0ea5e9]"></span>
+          // Client Testimonials
+          <span className="w-8 h-[1px] bg-[#0ea5e9]"></span>
+        </motion.div>
         <motion.h2 
           initial={{ opacity: 0, y: 12 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ delay: 0.1 }}
-          className="text-3xl md:text-4xl font-bold text-[var(--text-primary)] tracking-tight"
+          className="text-3xl md:text-4xl font-extrabold text-gray-900 tracking-tight"
         >
           Loved by our partners
         </motion.h2>
@@ -97,7 +110,7 @@ export default function ReviewsSection() {
 
               {/* Author row */}
               <div className="flex items-center gap-4 pt-5 border-t border-gray-100 mt-2">
-                <div className="w-11 h-11 rounded-full flex items-center justify-center font-bold text-white bg-[var(--brand-secondary)] shadow-inner">
+                <div className="w-11 h-11 rounded-full flex items-center justify-center font-bold text-[#0ea5e9] bg-blue-50 shadow-inner border border-blue-100">
                   {r.avatar}
                 </div>
                 <div>

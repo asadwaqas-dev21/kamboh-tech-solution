@@ -6,6 +6,7 @@ import FounderSection from "@/components/FounderSection";
 import FAQSection from "@/components/FAQSection";
 import CTASection from "@/components/CTASection";
 import Footer from "@/components/Footer";
+import ReviewsSection from "@/components/ReviewsSection";
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
         <StatsSection />
         <ServicesSection />
         <FounderSection />
+        <ReviewsSection />
         <FAQSection />
         <CTASection />
       </main>

@@ -36,10 +36,7 @@ const footerLinks = {
     "Website Development",
     "SEO",
     "Backend Development",
-    "UI/UX Design",
-    "Frontend Development",
-    "Firebase",
-    "Supabase"
+
   ],
 };
 
