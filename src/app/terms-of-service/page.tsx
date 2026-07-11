@@ -161,15 +161,15 @@ export default function TermsOfServicePage() {
                 <li>
                   Email:{" "}
                   <a
-                    href="mailto:sal@growwithnextify.com"
+                    href="mailto:kambtech@gmail.com"
                     className="text-[var(--brand-primary)] font-semibold hover:underline"
                   >
-                    sal@growwithnextify.com
+                    kambtech@gmail.com
                   </a>
                 </li>
-                <li>UAE: +971 56 562 9496</li>
-                <li>PAK: +92 301 9651202</li>
-                <li>Address: Laal Building, Frij Al Murar, Deira, Dubai, UAE</li>
+
+                <li>PAK: +92 302 8207226</li>
+                <li>Address: Plot 111 Block A1 PIA Housing Society Johar Town Lahore Pakistan</li>
               </ul>
             </section>
           </div>

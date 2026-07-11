@@ -9,18 +9,25 @@
   --border: #e5e7eb;
 
   /* Brand Colors (From Logo) */
-  --brand-primary: #1d9c39;
-  /* Growth Green */
-  --brand-primary-alt: #167a2c;
-  --brand-secondary: #1e5d99;
-  /* Professional Blue */
-  --brand-secondary-alt: #164673;
+  --brand-primary: #0B58E2;
+  /* Royal Blue */
+  --brand-primary-alt: #0B308E;
+  /* Electric Blue */
+  --brand-secondary: #041243;
+  /* Primary Dark Navy */
+  --brand-secondary-alt: #04154E;
+  /* Secondary Navy */
+  --brand-accent: #079EEE;
+  /* Cyan Blue */
+  --bg-dark: #020E40;
 }
 
 @theme inline {
   --color-background: var(--bg-primary);
   --color-foreground: var(--text-primary);
   --font-sans: var(--font-poppins), "Inter", system-ui, sans-serif;
+  --color-gray-900: var(--brand-secondary);
+  --color-gray-800: var(--brand-secondary-alt);
 }
 
 * {
@@ -57,13 +64,13 @@ body {
   background: var(--brand-primary);
   transition: transform 0.2s, background-color 0.2s, box-shadow 0.2s;
   border: none;
-  box-shadow: 0 4px 12px rgba(29, 156, 57, 0.3);
+  box-shadow: 0 4px 12px rgba(11, 88, 226, 0.3);
 }
 
 .btn-primary:hover {
   background: var(--brand-primary-alt);
   transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(29, 156, 57, 0.4);
+  box-shadow: 0 6px 16px rgba(11, 88, 226, 0.4);
 }
 
 /* Secondary Button - Deep Professional Blue */
@@ -76,15 +83,15 @@ body {
   font-weight: 600;
   font-size: 0.95rem;
   color: var(--brand-secondary);
-  background: rgba(30, 93, 153, 0.05);
-  border: 1.5px solid rgba(30, 93, 153, 0.2);
+  background: rgba(4, 18, 67, 0.05);
+  border: 1.5px solid rgba(4, 18, 67, 0.2);
   transition: background 0.2s, color 0.2s, border-color 0.2s;
 }
 
 .btn-ghost:hover {
-  background: rgba(30, 93, 153, 0.1);
+  background: rgba(4, 18, 67, 0.1);
   color: var(--brand-secondary-alt);
-  border-color: rgba(30, 93, 153, 0.4);
+  border-color: rgba(4, 18, 67, 0.4);
 }
 
 /* Solid Accents using Secondary Color */
@@ -105,8 +112,8 @@ body {
 }
 
 .card:hover {
-  border-color: rgba(30, 93, 153, 0.3);
-  box-shadow: 0 8px 24px rgba(30, 93, 153, 0.08);
+  border-color: rgba(4, 18, 67, 0.3);
+  box-shadow: 0 8px 24px rgba(4, 18, 67, 0.08);
   transform: translateY(-2px);
 }
 
@@ -120,9 +127,9 @@ body {
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  background: rgba(29, 156, 57, 0.1);
+  background: rgba(11, 88, 226, 0.1);
   color: var(--brand-primary);
-  border: 1px solid rgba(29, 156, 57, 0.2);
+  border: 1px solid rgba(11, 88, 226, 0.2);
 }
 
 /* Hover Links */

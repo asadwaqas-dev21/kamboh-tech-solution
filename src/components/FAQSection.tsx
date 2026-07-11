@@ -6,20 +6,20 @@ import { Plus, Minus } from "lucide-react";
 
 const faqs = [
   {
-    q: "What is AEO (Answer Engine Optimization)?",
-    a: "AEO, or Answer Engine Optimization, is the practice of optimizing your content and online presence to appear in AI-generated answers. This includes platforms like ChatGPT, Google AI Overviews, Perplexity, and Gemini. As more users get answers directly from AI rather than clicking search results, being cited by these engines is critical for visibility.",
+    q: "How long does it take to build a custom website or software?",
+    a: "Timelines depend on the complexity and scope of the project. A standard corporate website can take 3 to 6 weeks, while complex custom software or scalable web applications may take 3 to 6 months. We provide clear roadmaps and milestones during our discovery phase.",
   },
   {
-    q: "How is AEO different from traditional SEO?",
-    a: "Traditional SEO focuses on ranking your website in Google's blue-link results through keyword targeting, backlinks, and technical optimization. AEO goes further — it optimizes your content structure, authority signals, and entity associations so that AI models pull your brand as a trusted source when answering user queries. Think of AEO as the next evolution of SEO.",
+    q: "What is your UI/UX design process?",
+    a: "We start with deep research into your users and business goals. From there, we create wireframes to map out the user journey, followed by high-fidelity prototypes. We focus on making the software intuitive, accessible, and aligned with your brand before any code is written.",
   },
   {
-    q: "How long does SEO take to show results?",
-    a: "Most clients see measurable ranking improvements within 60–90 days, with significant traffic gains by month 4–6. SEO is a compounding channel — results build over time and continue growing without ongoing ad spend. We set clear milestones and provide monthly reporting so you're never in the dark.",
+    q: "Do you provide ongoing support and maintenance?",
+    a: "Yes! Launching is just the beginning. We offer ongoing maintenance, managed IT support, and continuous feature development to ensure your software remains secure, fast, and scalable as your business grows.",
   },
   {
-    q: "Do you offer custom pricing packages?",
-    a: "Yes. Every business has unique requirements and challenges. After our initial consultation call, we design a custom strategy and pricing plan that aligns perfectly with your goals and budget.",
+    q: "Can you integrate with our existing tools and systems?",
+    a: "Absolutely. We specialize in building custom APIs and integrating third-party tools like CRMs, ERPs, payment gateways, and marketing automation platforms to streamline your operations and eliminate data silos.",
   }
 ];
 

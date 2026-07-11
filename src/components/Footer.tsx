@@ -17,13 +17,11 @@ const footerLinks = {
 };
 
 const contact = [
-  { icon: <Mail size={16} />, text: "sal@growwithnextify.com", href: "mailto:sal@growwithnextify.com" },
-  { icon: <Phone size={16} />, text: "UAE: +971 56 562 9496", href: "tel:+971565629496" },
-  { icon: <Phone size={16} />, text: "PAK: +92 301 9651202", href: "tel:+923019651202" },
+  { icon: <Mail size={16} />, text: "kambtech@gmail.com", href: "mailto:kambtech@gmail.com" },
+  { icon: <Phone size={16} />, text: "PAK: +92 302 8207226", href: "tel:+923028207226" },
   {
     icon: <MapPin size={16} />,
-    text: "Laal Building, Frij Al Murar, Deira, Dubai, UAE",
-    href: "https://www.google.com/maps/search/?api=1&query=Laal+Building+Frij+Al+Murar+Deira+Dubai+UAE",
+    text: "Plot 111 Block A1 PIA Housing Society Johar Town Lahore Pakistan",
   },
 ];
 
@@ -44,26 +42,26 @@ export default function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="relative bg-[#050b14] overflow-hidden border-t border-[#13233a]">
+    <footer className="relative bg-[var(--bg-dark)] overflow-hidden border-t border-[var(--brand-secondary-alt)]">
       {/* Subtle Background Glow */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-3xl h-[400px] bg-[var(--brand-primary)] opacity-10 blur-[140px] pointer-events-none rounded-full" />
-      
+
       <div className="relative max-w-7xl mx-auto px-6 lg:px-8 pt-24 pb-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 lg:gap-8 mb-20">
-          
+
           {/* Brand & CTA Column */}
           <div className="lg:col-span-4 flex flex-col items-start">
             <a href="/" className="inline-block mb-8 transition-transform hover:scale-105 duration-300">
-              <img 
-                src="/logo.png" 
-                alt="Kamboh Tech Solutions" 
-                className="h-10 md:h-14 w-auto object-contain brightness-0 invert opacity-95 hover:opacity-100 transition-opacity" 
+              <img
+                src="/logo.png"
+                alt="Kamboh Tech Solutions"
+                className="h-10 md:h-14 w-auto object-contain brightness-0 invert opacity-95 hover:opacity-100 transition-opacity"
               />
             </a>
             <p className="text-[#8c9fba] text-[15px] leading-relaxed mb-8 max-w-sm font-light">
               We engineer scalable growth through SEO, AI Search Optimization, and data-driven performance marketing. Your dedicated partner for modern digital dominance.
             </p>
-            <a 
+            <a
               href="https://calendly.com/sal-growwithnextify/30min"
               target="_blank"
               rel="noopener noreferrer"

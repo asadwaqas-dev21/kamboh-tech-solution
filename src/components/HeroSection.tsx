@@ -38,12 +38,12 @@ export default function HeroSection() {
 
         {/* Heading */}
         <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[var(--text-primary)] leading-tight mb-6 tracking-tight">
-          Building Solutions That Drive Business Growth
+          Your Vision, Powered by Technology
         </h1>
 
         {/* Subheading */}
         <p className="text-lg md:text-xl text-[var(--text-secondary)] font-light max-w-2xl leading-relaxed mb-5 text-center">
-          Custom software, automation, and digital experiences tailored to your business.
+          Custom software, Websites, and digital experiences tailored to your business.
         </p>
 
         {/* Pills */}

@@ -1,0 +1,102 @@
+"use client";
+
+import { motion } from "framer-motion";
+import { Code2, Monitor, Cloud, ShieldCheck, PenTool, Wrench } from "lucide-react";
+
+const services = [
+  {
+    id: "01",
+    title: "Custom Software",
+    description: "Bespoke platforms, internal tools, and automations built around how your team actually works — not off-the-shelf compromises.",
+    icon: <Code2 className="w-6 h-6" />,
+  },
+  {
+    id: "02",
+    title: "Web & Mobile Apps",
+    description: "Fast, responsive web apps and native-quality mobile experiences in React, Next.js and Flutter — shipped and maintained.",
+    icon: <Monitor className="w-6 h-6" />,
+  },
+  {
+    id: "03",
+    title: "Cloud & DevOps",
+    description: "Cloud migration, CI/CD pipelines, and infrastructure-as-code on AWS — scalable, observable, and cost-controlled.",
+    icon: <Cloud className="w-6 h-6" />,
+  },
+  {
+    id: "04",
+    title: "Cybersecurity",
+    description: "Security audits, penetration testing, and hardening — so your data, your customers, and your reputation stay protected.",
+    icon: <ShieldCheck className="w-6 h-6" />,
+  },
+  {
+    id: "05",
+    title: "UI/UX Design",
+    description: "Research-led product design and design systems that make complex software feel effortless to use — and easy to sell.",
+    icon: <PenTool className="w-6 h-6" />,
+  },
+  {
+    id: "06",
+    title: "IT Consulting & Support",
+    description: "Managed IT, system integration, and a real team on the other end of the line — proactive support, not just ticket-closing.",
+    icon: <Wrench className="w-6 h-6" />,
+  },
+];
+
+export default function ServicesSection() {
+  return (
+    <section id="services" className="relative py-24 bg-[#fafafa]">
+      <div className="max-w-7xl mx-auto px-6 lg:px-8">
+        <div className="text-center mb-16">
+          <motion.h2 
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="text-3xl md:text-4xl font-bold text-[var(--brand-secondary)]"
+          >
+            Our Services
+          </motion.h2>
+          <motion.p 
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.1 }}
+            className="mt-4 text-lg text-gray-500 max-w-2xl mx-auto"
+          >
+            End-to-end technology solutions tailored to drive your business forward.
+          </motion.p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+          {services.map((service, index) => (
+            <motion.div
+              key={service.id}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: index * 0.1 }}
+              className="bg-white rounded-2xl p-8 border border-gray-100 shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col items-start"
+            >
+              {/* Top Label */}
+              <div className="text-xs font-mono font-bold tracking-widest text-[#a8b4c5] mb-6 uppercase">
+                SVC // {service.id}
+              </div>
+
+              {/* Icon */}
+              <div className="w-12 h-12 rounded-xl bg-blue-50/80 flex items-center justify-center text-[var(--brand-primary)] mb-6">
+                {service.icon}
+              </div>
+
+              {/* Text Content */}
+              <h3 className="text-xl font-bold text-[var(--brand-secondary)] mb-3">
+                {service.title}
+              </h3>
+              <p className="text-gray-500 text-[15px] leading-relaxed">
+                {service.description}
+              </p>
+            </motion.div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
