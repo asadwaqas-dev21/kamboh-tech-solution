@@ -56,8 +56,8 @@ export default function Footer() {
             <a href="/" className="inline-block mb-8 transition-transform hover:scale-105 duration-300">
               <img 
                 src="/logo.png" 
-                alt="GrowWithNextify" 
-                className="h-20 w-auto object-contain brightness-0 invert opacity-95 hover:opacity-100 transition-opacity" 
+                alt="Kamboh Tech Solutions" 
+                className="h-10 md:h-14 w-auto object-contain brightness-0 invert opacity-95 hover:opacity-100 transition-opacity" 
               />
             </a>
             <p className="text-[#8c9fba] text-[15px] leading-relaxed mb-8 max-w-sm font-light">
@@ -130,7 +130,7 @@ export default function Footer() {
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-5">
           <p className="text-[14px] text-[#6b7b93] font-light">
-            &copy; {year} GrowWithNextify. All rights reserved.
+            &copy; {year} Kamboh Tech Solutions. All rights reserved.
           </p>
           <div className="flex items-center gap-8">
             <a href="/privacy-policy" className="text-[14px] text-[#6b7b93] hover:text-white transition-colors duration-200 font-light">

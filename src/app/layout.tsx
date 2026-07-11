@@ -9,12 +9,12 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "GrowWithNextify — SEO, AEO & Performance Marketing",
+  title: "Kamboh Tech Solutions — SEO, AEO & Performance Marketing",
   description:
     "We help businesses generate qualified leads through SEO, AI Search Optimization (AEO), paid ads, and conversion-focused marketing systems.",
   keywords: ["SEO", "AEO", "AI Search Optimization", "Performance Marketing", "Lead Generation"],
   openGraph: {
-    title: "GrowWithNextify — SEO, AEO & Performance Marketing",
+    title: "Kamboh Tech Solutions — SEO, AEO & Performance Marketing",
     description: "Grow your business with SEO, AI Search Optimization, and performance-driven marketing.",
     type: "website",
     images: ["/fav-icon.png"],

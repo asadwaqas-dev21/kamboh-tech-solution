@@ -20,7 +20,7 @@ export default function Navbar() {
 
       <nav className="relative max-w-7xl mx-auto px-4 md:px-6 h-20 flex items-center justify-between">
         <a href="/" className="flex items-center gap-3 shrink-0">
-          <img src="/logo.png" alt="Company Logo" className="h-16 md:h-28 w-auto object-contain transition-all duration-300" />
+          <img src="/logo.png" alt="Kamboh Tech Solutions Logo" className="h-10 md:h-14 w-auto object-contain transition-all duration-300" />
         </a>
 
         {/* Centered links — absolute so they're dead center regardless of logo/CTA width */}
