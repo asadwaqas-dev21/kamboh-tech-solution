@@ -161,10 +161,10 @@ export default function TermsOfServicePage() {
                 <li>
                   Email:{" "}
                   <a
-                    href="mailto:kambtech@gmail.com"
+                    href="mailto:kambotech@gmail.com"
                     className="text-[var(--brand-primary)] font-semibold hover:underline"
                   >
-                    kambtech@gmail.com
+                    kambotech@gmail.com
                   </a>
                 </li>
 

@@ -38,8 +38,8 @@ export default function ContactPage() {
                   </div>
                   <div className="pt-2">
                     <p className="text-[11px] uppercase tracking-widest font-bold text-gray-400 mb-1">Email</p>
-                    <a href="mailto:hello@kambohtech.com" className="text-gray-900 font-medium text-[15px] hover:text-[#0ea5e9] transition-colors">
-                      hello@kambohtech.com
+                    <a href="mailto:kambotech@gmail.com" className="text-gray-900 font-medium text-[15px] hover:text-[#0ea5e9] transition-colors">
+                      kambotech@gmail.com
                     </a>
                   </div>
                 </div>

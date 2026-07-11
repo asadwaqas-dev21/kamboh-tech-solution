@@ -100,10 +100,10 @@ export default function PrivacyPolicyPage() {
               <p className="mt-3">
                 To exercise any of these rights, email us at{" "}
                 <a
-                  href="mailto:sal@growwithnextify.com"
+                  href="mailto:kambotech@gmail.com"
                   className="text-[var(--brand-primary)] font-semibold hover:underline"
                 >
-                  sal@growwithnextify.com
+                  kambotech@gmail.com
                 </a>
                 .
               </p>
@@ -143,10 +143,10 @@ export default function PrivacyPolicyPage() {
                 <li>
                   Email:{" "}
                   <a
-                    href="mailto:sal@growwithnextify.com"
+                    href="mailto:kambotech@gmail.com"
                     className="text-[var(--brand-primary)] font-semibold hover:underline"
                   >
-                    kambtech@gmail.com
+                    kambotech@gmail.com
                   </a>
                 </li>
 

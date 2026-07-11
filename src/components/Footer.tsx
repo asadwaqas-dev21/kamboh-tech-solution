@@ -44,7 +44,7 @@ const footerLinks = {
 };
 
 const contact = [
-  { icon: <Mail size={16} />, text: "kambtech@gmail.com", href: "mailto:kambtech@gmail.com" },
+  { icon: <Mail size={16} />, text: "kambotech@gmail.com", href: "mailto:kambotech@gmail.com" },
   { icon: <Phone size={16} />, text: "PAK: +92 302 8207226", href: "tel:+923028207226" },
   {
     icon: <MapPin size={16} />,
