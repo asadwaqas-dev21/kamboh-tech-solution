@@ -20,10 +20,13 @@ function escapeHtml(str: string) {
 
 export async function POST(req: Request) {
   try {
-    const { name, email, phone, requirements } = (await req.json()) as {
+    const { name, email, phone, company, service, budget, requirements } = (await req.json()) as {
       name?: string;
       email?: string;
       phone?: string;
+      company?: string;
+      service?: string;
+      budget?: string;
       requirements?: string;
     };
 
@@ -31,6 +34,9 @@ export async function POST(req: Request) {
     const cleanName = (name ?? "").trim();
     const cleanEmail = (email ?? "").trim();
     const cleanPhone = (phone ?? "").trim();
+    const cleanCompany = (company ?? "").trim();
+    const cleanService = (service ?? "").trim();
+    const cleanBudget = (budget ?? "").trim();
     const cleanRequirements = (requirements ?? "").trim();
 
     if (!cleanRequirements) {
@@ -94,6 +100,9 @@ export async function POST(req: Request) {
           <tr><td style="padding:6px 0;color:#64748B;font-size:13px;font-weight:600;width:80px;">Name</td><td style="padding:6px 0;font-size:14px;color:#0F172A;">${escapeHtml(cleanName || "—")}</td></tr>
           <tr><td style="padding:6px 0;color:#64748B;font-size:13px;font-weight:600;">Email</td><td style="padding:6px 0;font-size:14px;">${cleanEmail ? `<a href="mailto:${escapeHtml(cleanEmail)}" style="color:#1E5D99;text-decoration:none;">${escapeHtml(cleanEmail)}</a>` : `<span style="color:#0F172A;">—</span>`}</td></tr>
           <tr><td style="padding:6px 0;color:#64748B;font-size:13px;font-weight:600;">Phone</td><td style="padding:6px 0;font-size:14px;">${cleanPhone ? `<a href="tel:${escapeHtml(cleanPhone)}" style="color:#1E5D99;text-decoration:none;">${escapeHtml(cleanPhone)}</a>` : `<span style="color:#0F172A;">—</span>`}</td></tr>
+          <tr><td style="padding:6px 0;color:#64748B;font-size:13px;font-weight:600;">Company</td><td style="padding:6px 0;font-size:14px;color:#0F172A;">${escapeHtml(cleanCompany || "—")}</td></tr>
+          <tr><td style="padding:6px 0;color:#64748B;font-size:13px;font-weight:600;">Service</td><td style="padding:6px 0;font-size:14px;color:#0F172A;">${escapeHtml(cleanService || "—")}</td></tr>
+          <tr><td style="padding:6px 0;color:#64748B;font-size:13px;font-weight:600;">Budget</td><td style="padding:6px 0;font-size:14px;color:#0F172A;">${escapeHtml(cleanBudget || "—")}</td></tr>
         </table>
         <p style="margin:22px 0 8px;color:#64748B;font-size:13px;font-weight:600;">Requirements</p>
         <div style="background:#F8FAFC;border-left:3px solid #196d24;padding:14px 16px;font-size:14px;line-height:1.6;color:#0F172A;white-space:pre-wrap;border-radius:4px;">${escapeHtml(cleanRequirements)}</div>
@@ -114,6 +123,9 @@ export async function POST(req: Request) {
       `Name:  ${cleanName || "—"}`,
       `Email: ${cleanEmail || "—"}`,
       `Phone: ${cleanPhone || "—"}`,
+      `Company: ${cleanCompany || "—"}`,
+      `Service: ${cleanService || "—"}`,
+      `Budget: ${cleanBudget || "—"}`,
       "",
       "Project Requirements:",
       cleanRequirements,
