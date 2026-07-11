@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Code2, Monitor, Cloud, ShieldCheck, PenTool, Wrench } from "lucide-react";
+import { Code2, Monitor, Cloud, ShieldCheck, PenTool, Wrench, Layout, Database, Server } from "lucide-react";
 
 const services = [
   {
@@ -39,6 +39,24 @@ const services = [
     title: "IT Consulting & Support",
     description: "Managed IT, system integration, and a real team on the other end of the line — proactive support, not just ticket-closing.",
     icon: <Wrench className="w-6 h-6" />,
+  },
+  {
+    id: "07",
+    title: "Frontend Development",
+    description: "Pixel-perfect, accessible, and highly interactive user interfaces built with React, Vue, and modern CSS frameworks.",
+    icon: <Layout className="w-6 h-6" />,
+  },
+  {
+    id: "08",
+    title: "Firebase Integration",
+    description: "Rapid backend development, real-time databases, authentication, and cloud functions powered by Google's Firebase.",
+    icon: <Database className="w-6 h-6" />,
+  },
+  {
+    id: "09",
+    title: "Supabase Architecture",
+    description: "Open-source Firebase alternative leveraging the power of PostgreSQL for robust, scalable backend architectures.",
+    icon: <Server className="w-6 h-6" />,
   },
 ];
 

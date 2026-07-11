@@ -31,7 +31,16 @@ const FacebookIcon = () => (
 );
 
 const footerLinks = {
-  Services: ["Mobile App Development", "Website Development", "SEO", "Backend Development",],
+  Services: [
+    "Mobile App Development",
+    "Website Development",
+    "SEO",
+    "Backend Development",
+    "UI/UX Design",
+    "Frontend Development",
+    "Firebase",
+    "Supabase"
+  ],
 };
 
 const contact = [

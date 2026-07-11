@@ -110,6 +110,10 @@ export default function ContactForm() {
               <option value="Mobile App Development">Mobile App Development</option>
               <option value="SEO">SEO</option>
               <option value="Backend Development">Backend Development</option>
+              <option value="UI/UX Design">UI/UX Design</option>
+              <option value="Frontend Development">Frontend Development</option>
+              <option value="Firebase">Firebase</option>
+              <option value="Supabase">Supabase</option>
               <option value="Other">Other</option>
             </select>
             <div className="absolute inset-y-0 right-4 flex items-center pointer-events-none text-gray-400">

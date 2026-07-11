@@ -1,26 +1,25 @@
 import {
-  ArrowUpRight,
+  Monitor,
+  Smartphone,
   Search,
-  Globe,
-  FileText,
-  BarChart2,
-  Headphones,
-  Share2,
-  Bot,
+  Database,
   Phone,
-  ChevronRight
+  ChevronRight,
+  Layout,
+  Server,
+  PenTool
 } from "lucide-react";
 
 export default function HeroSection() {
   const pills = [
-    { name: "Outbound", icon: ArrowUpRight },
-    { name: "Inbound", icon: Search },
-    { name: "SEO · AEO · GEO", icon: Globe },
-    { name: "Content Automation", icon: FileText },
-    { name: "Ads", icon: BarChart2 },
-    { name: "Customer Support", icon: Headphones },
-    { name: "Back Office", icon: Share2 },
-    { name: "AI Agents", icon: Bot },
+    { name: "Website Development", icon: Monitor },
+    { name: "Mobile App Development", icon: Smartphone },
+    { name: "SEO", icon: Search },
+    { name: "Backend Development", icon: Database },
+    { name: "UI/UX Design", icon: PenTool },
+    { name: "Frontend Development", icon: Layout },
+    { name: "Firebase", icon: Database },
+    { name: "Supabase", icon: Server },
   ];
 
   return (
@@ -64,13 +63,11 @@ export default function HeroSection() {
 
         {/* CTA Button */}
         <a
-          href="https://calendly.com/sal-growwithnextify/30min"
-          target="_blank"
-          rel="noopener noreferrer"
+          href="/contact"
           className="flex items-center gap-3 px-8 py-4 rounded-full bg-[var(--brand-primary)] hover:bg-[var(--brand-primary-alt)] text-white font-medium text-base transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5"
         >
           <Phone size={20} className="text-white/80" />
-          Book a Consultation Call
+          Contact us for more details
           <ChevronRight size={20} className="text-white/80" />
         </a>
       </div>
