@@ -40,9 +40,8 @@ export default function HeroSection() {
           Your Vision, Powered by Technology
         </h1>
 
-        {/* Subheading */}
         <p className="text-lg md:text-xl text-[var(--text-secondary)] font-light max-w-2xl leading-relaxed mb-5 text-center">
-          Custom software, Websites, and digital experiences tailored to your business.
+          Your vision, powered by technology. Custom software, websites, and digital experiences tailored to your business.
         </p>
 
         {/* Pills */}
