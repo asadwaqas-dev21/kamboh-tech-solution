@@ -2,32 +2,26 @@
 
 :root {
   --bg-primary: #ffffff;
-  --bg-secondary: #fafafa;
-  --text-primary: #111827;
-  --text-secondary: #4b5563;
+  --bg-secondary: #f8fafc;
+  --text-primary: #0b1220;
+  --text-secondary: #64748b;
   --text-muted: #9ca3af;
-  --border: #e5e7eb;
+  --border: #e2e8f0;
 
-  /* Brand Colors (From Logo) */
-  --brand-primary: #0B58E2;
-  /* Royal Blue */
-  --brand-primary-alt: #0B308E;
-  /* Electric Blue */
-  --brand-secondary: #041243;
-  /* Primary Dark Navy */
-  --brand-secondary-alt: #04154E;
-  /* Secondary Navy */
-  --brand-accent: #079EEE;
-  /* Cyan Blue */
-  --bg-dark: #020E40;
+  /* Brand Colors */
+  --brand-primary: #2563eb;
+  --brand-primary-alt: #1d4ed8;
+  --brand-accent: #06b6d4;
+  --bg-dark: #0b1220;
 }
 
 @theme inline {
   --color-background: var(--bg-primary);
   --color-foreground: var(--text-primary);
-  --font-sans: var(--font-poppins), "Inter", system-ui, sans-serif;
-  --color-gray-900: var(--brand-secondary);
-  --color-gray-800: var(--brand-secondary-alt);
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --color-gray-900: var(--text-primary);
+  --color-gray-800: #1e293b;
+  --color-gray-500: var(--text-secondary);
 }
 
 * {
@@ -55,65 +49,57 @@ body {
 .btn-primary {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 8px;
-  padding: 12px 18px;
-  border-radius: 999px;
-  font-weight: 600;
-  font-size: 0.95rem;
+  padding: 0 24px;
+  height: 48px;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 16px;
   color: #ffffff;
   background: var(--brand-primary);
-  transition: transform 0.2s, background-color 0.2s, box-shadow 0.2s;
+  transition: background-color 0.2s, transform 0.2s;
   border: none;
-  box-shadow: 0 4px 12px rgba(11, 88, 226, 0.3);
 }
 
 .btn-primary:hover {
   background: var(--brand-primary-alt);
-  transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(11, 88, 226, 0.4);
+  transform: translateY(-1px);
 }
 
-/* Secondary Button - Deep Professional Blue */
+/* Secondary Button */
 .btn-ghost {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 8px;
-  padding: 12px 18px;
-  border-radius: 999px;
-  font-weight: 600;
-  font-size: 0.95rem;
-  color: var(--brand-secondary);
-  background: rgba(4, 18, 67, 0.05);
-  border: 1.5px solid rgba(4, 18, 67, 0.2);
+  padding: 0 24px;
+  height: 48px;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--text-primary);
+  background: transparent;
+  border: 1px solid var(--border);
   transition: background 0.2s, color 0.2s, border-color 0.2s;
 }
 
 .btn-ghost:hover {
-  background: rgba(4, 18, 67, 0.1);
-  color: var(--brand-secondary-alt);
-  border-color: rgba(4, 18, 67, 0.4);
+  background: var(--bg-secondary);
+  border-color: #cbd5e1;
 }
 
-/* Solid Accents using Secondary Color */
-.gradient-secondary-bg {
-  background: var(--brand-secondary);
-}
-
-.gradient-text {
-  color: var(--brand-primary);
-}
-
-/* Cards & Accents */
+/* Cards */
 .card {
   background: var(--bg-primary);
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: 16px;
   transition: transform 0.2s ease, border-color 0.2s, box-shadow 0.2s;
 }
 
 .card:hover {
-  border-color: rgba(4, 18, 67, 0.3);
-  box-shadow: 0 8px 24px rgba(4, 18, 67, 0.08);
+  border-color: #cbd5e1;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
   transform: translateY(-2px);
 }
 
@@ -121,15 +107,15 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 6px 14px;
+  padding: 6px 12px;
   border-radius: 999px;
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
-  background: rgba(11, 88, 226, 0.1);
-  color: var(--brand-primary);
-  border: 1px solid rgba(11, 88, 226, 0.2);
+  background: var(--bg-secondary);
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
 }
 
 /* Hover Links */

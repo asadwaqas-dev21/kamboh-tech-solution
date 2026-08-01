@@ -1,12 +1,14 @@
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
-import StatsSection from "@/components/StatsSection";
+import TrustSection from "@/components/TrustSection";
+import OutcomesSection from "@/components/OutcomesSection";
 import ServicesSection from "@/components/ServicesSection";
-import FounderSection from "@/components/FounderSection";
-import FAQSection from "@/components/FAQSection";
-import CTASection from "@/components/CTASection";
+import FeaturedWorkSection from "@/components/FeaturedWorkSection";
+import ProcessSection from "@/components/ProcessSection";
+import WhyChooseUsSection from "@/components/WhyChooseUsSection";
+import IndustriesSection from "@/components/IndustriesSection";
+import FinalCTASection from "@/components/FinalCTASection";
 import Footer from "@/components/Footer";
-import ReviewsSection from "@/components/ReviewsSection";
 
 export default function Home() {
   return (
@@ -14,12 +16,14 @@ export default function Home() {
       <Navbar />
       <main>
         <HeroSection />
-        <StatsSection />
-        <ServicesSection limit={6} />
-        <FounderSection />
-        <ReviewsSection />
-        <FAQSection />
-        <CTASection />
+        <TrustSection />
+        <OutcomesSection />
+        <ServicesSection />
+        <FeaturedWorkSection />
+        <ProcessSection />
+        <WhyChooseUsSection />
+        <IndustriesSection />
+        <FinalCTASection />
       </main>
       <Footer />
     </>

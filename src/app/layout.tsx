@@ -1,28 +1,27 @@
 import type { Metadata } from "next";
-import { Poppins } from "next/font/google";
+import { Inter } from "next/font/google";
 import "./globals.css";
 
-const poppins = Poppins({
-  variable: "--font-poppins",
+const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700", "800", "900"],
+  weight: ["300", "400", "500", "600", "700"],
 });
 
 export const metadata: Metadata = {
-  title: "Kamboh Tech Solutions — SEO, AEO & Performance Marketing",
-  description:
-    "We help businesses generate qualified leads through SEO, AI Search Optimization (AEO), paid ads, and conversion-focused marketing systems.",
-  keywords: ["SEO", "AEO", "AI Search Optimization", "Performance Marketing", "Lead Generation"],
+  title: "Mobile App, Web & AI Automation Company | Kamboh Tech Solutions",
+  description: "Kamboh Tech Solutions develops mobile apps, Next.js websites, backend systems, AI automation and SEO solutions for startups and growing businesses.",
+  keywords: ["Mobile App Development", "Next.js Web Development", "AI Automation", "Backend Development", "SEO", "Flutter", "Supabase"],
   openGraph: {
-    title: "Kamboh Tech Solutions — SEO, AEO & Performance Marketing",
-    description: "Grow your business with SEO, AI Search Optimization, and performance-driven marketing.",
+    title: "Mobile App, Web & AI Automation Company | Kamboh Tech Solutions",
+    description: "Kamboh Tech Solutions develops mobile apps, Next.js websites, backend systems, AI automation and SEO solutions for startups and growing businesses.",
     type: "website",
-    images: ["/fav-icon.png"],
+    images: ["/opengraph-image.png"],
   },
   icons: {
-    icon: "/fav-icon.png",
-    shortcut: "/fav-icon.png",
-    apple: "/fav-icon.png",
+    icon: "/icon.png",
+    shortcut: "/icon.png",
+    apple: "/icon.png",
   },
 };
 
@@ -32,8 +31,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${poppins.variable} h-full`}>
-      <body suppressHydrationWarning className="min-h-full flex flex-col bg-white text-slate-900 antialiased">
+    <html lang="en" className={`${inter.variable} h-full`}>
+      <body suppressHydrationWarning className="min-h-full flex flex-col bg-[var(--bg-primary)] text-[var(--text-primary)] antialiased">
         {children}
       </body>
     </html>

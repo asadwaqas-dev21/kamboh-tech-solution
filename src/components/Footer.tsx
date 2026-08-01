@@ -1,4 +1,5 @@
 import { Mail, Phone, MapPin, ArrowRight } from "lucide-react";
+import Link from "next/link";
 
 const LinkedInIcon = () => (
   <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -32,11 +33,19 @@ const FacebookIcon = () => (
 
 const footerLinks = {
   Services: [
-    "Mobile App Development",
-    "Website Development",
-    "SEO",
-    "Backend Development",
-
+    { name: "Mobile App Development", path: "/services/mobile-app-development" },
+    { name: "Web App Development", path: "/services/web-application-development" },
+    { name: "Backend & API", path: "/services/backend-api-development" },
+    { name: "AI Automation", path: "/services/ai-automation" },
+    { name: "Claude Code Development", path: "/services/claude-code-development" },
+    { name: "SEO Services", path: "/services/seo" },
+  ],
+  Company: [
+    { name: "Work", path: "/work" },
+    { name: "Industries", path: "/industries" },
+    { name: "Process", path: "/process" },
+    { name: "About", path: "/about" },
+    { name: "Insights", path: "/insights" },
   ],
 };
 
@@ -90,25 +99,23 @@ export default function Footer() {
 
           {/* Brand & CTA Column */}
           <div className="lg:col-span-4 flex flex-col items-start">
-            <a href="/" className="inline-block mb-8 transition-transform hover:scale-105 duration-300">
+            <Link href="/" className="inline-block mb-8 transition-transform hover:scale-105 duration-300">
               <img
                 src="/logo.png"
                 alt="Kamboh Tech Solutions"
                 className="h-10 md:h-14 w-auto object-contain brightness-0 invert opacity-95 hover:opacity-100 transition-opacity"
               />
-            </a>
+            </Link>
             <p className="text-[#8c9fba] text-[15px] leading-relaxed mb-8 max-w-sm font-light">
-              We engineer scalable growth through SEO, AI Search Optimization, and data-driven performance marketing. Your dedicated partner for modern digital dominance.
+              We build software, automate workflows and create digital experiences that help businesses grow. A practical technology partner for growing businesses.
             </p>
-            <a
-              href="https://calendly.com/sal-growwithnextify/30min"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-white/[0.03] hover:bg-[var(--brand-primary)] border border-white/10 hover:border-[var(--brand-primary)] text-white text-sm font-medium transition-all duration-300 group shadow-lg"
+            <Link
+              href="/contact"
+              className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-[var(--brand-primary)] hover:bg-[var(--brand-primary-alt)] text-white text-sm font-medium transition-all duration-300 group shadow-lg"
             >
-              Start Your Growth Journey
-              <ArrowRight size={16} className="text-[#8c9fba] group-hover:text-white group-hover:translate-x-1 transition-all duration-300" />
-            </a>
+              Start Your Project
+              <ArrowRight size={16} className="text-white/80 group-hover:text-white group-hover:translate-x-1 transition-all duration-300" />
+            </Link>
           </div>
 
           {/* Spacer */}
@@ -119,11 +126,26 @@ export default function Footer() {
             <h4 className="text-white font-semibold mb-7 text-[15px] tracking-wide">Services</h4>
             <ul className="flex flex-col gap-4.5">
               {footerLinks.Services.map((l) => (
-                <li key={l}>
-                  <a href="#" className="text-[15px] text-[#8c9fba] hover:text-white transition-colors duration-200 font-light flex items-center gap-2 group">
+                <li key={l.name}>
+                  <Link href={l.path} className="text-[14px] text-[#8c9fba] hover:text-white transition-colors duration-200 font-light flex items-center gap-2 group">
                     <span className="w-1.5 h-1.5 rounded-full bg-[var(--brand-primary)] opacity-0 group-hover:opacity-100 transition-opacity" />
-                    <span className="group-hover:translate-x-1 transition-transform duration-200">{l}</span>
-                  </a>
+                    <span className="group-hover:translate-x-1 transition-transform duration-200">{l.name}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Company Column */}
+          <div className="lg:col-span-2 pt-2">
+            <h4 className="text-white font-semibold mb-7 text-[15px] tracking-wide">Company</h4>
+            <ul className="flex flex-col gap-4.5">
+              {footerLinks.Company.map((l) => (
+                <li key={l.name}>
+                  <Link href={l.path} className="text-[14px] text-[#8c9fba] hover:text-white transition-colors duration-200 font-light flex items-center gap-2 group">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[var(--brand-primary)] opacity-0 group-hover:opacity-100 transition-opacity" />
+                    <span className="group-hover:translate-x-1 transition-transform duration-200">{l.name}</span>
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -132,22 +154,17 @@ export default function Footer() {
           {/* Contact Column */}
           <div className="lg:col-span-3 pt-2">
             <h4 className="text-white font-semibold mb-7 text-[15px] tracking-wide">Contact</h4>
-            <ul className="flex flex-col gap-5">
+            <ul className="flex flex-col gap-5 mb-8">
               {contact.map((c) => (
                 <li key={c.text}>
-                  <a href={c.href} className="flex items-start gap-3.5 text-[15px] text-[#8c9fba] hover:text-white transition-colors duration-200 group font-light">
+                  <a href={c.href} className="flex items-start gap-3.5 text-[14px] text-[#8c9fba] hover:text-white transition-colors duration-200 group font-light">
                     <span className="mt-0.5 text-[var(--brand-primary)] opacity-80 group-hover:opacity-100 transition-opacity bg-[var(--brand-primary)]/10 p-1.5 rounded-md">{c.icon}</span>
                     <span className="leading-relaxed">{c.text}</span>
                   </a>
                 </li>
               ))}
             </ul>
-          </div>
-
-          {/* Socials Column */}
-          <div className="lg:col-span-2 pt-2">
-            <h4 className="text-white font-semibold mb-7 text-[15px] tracking-wide">Connect</h4>
-            <div className="flex flex-wrap gap-3">
+            <div className="flex flex-wrap gap-3 mt-4">
               {socials.map((s) => (
                 <a
                   key={s.label}
@@ -155,7 +172,7 @@ export default function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={s.label}
-                  className="w-11 h-11 rounded-full bg-white/[0.03] border border-white/5 flex items-center justify-center text-[#8c9fba] hover:bg-[var(--brand-primary)] hover:border-[var(--brand-primary)] hover:text-white hover:scale-110 hover:-translate-y-1 transition-all duration-300 shadow-sm"
+                  className="w-10 h-10 rounded-full bg-white/[0.03] border border-white/5 flex items-center justify-center text-[#8c9fba] hover:bg-[var(--brand-primary)] hover:border-[var(--brand-primary)] hover:text-white hover:scale-110 hover:-translate-y-1 transition-all duration-300 shadow-sm"
                 >
                   {s.icon}
                 </a>
@@ -166,16 +183,16 @@ export default function Footer() {
 
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-5">
-          <p className="text-[14px] text-[#6b7b93] font-light">
+          <p className="text-[13px] text-[#6b7b93] font-light">
             &copy; {year} Kamboh Tech Solutions. All rights reserved.
           </p>
           <div className="flex items-center gap-8">
-            <a href="/privacy-policy" className="text-[14px] text-[#6b7b93] hover:text-white transition-colors duration-200 font-light">
+            <Link href="/privacy-policy" className="text-[13px] text-[#6b7b93] hover:text-white transition-colors duration-200 font-light">
               Privacy Policy
-            </a>
-            <a href="/terms-of-service" className="text-[14px] text-[#6b7b93] hover:text-white transition-colors duration-200 font-light">
+            </Link>
+            <Link href="/terms-of-service" className="text-[13px] text-[#6b7b93] hover:text-white transition-colors duration-200 font-light">
               Terms of Service
-            </a>
+            </Link>
           </div>
         </div>
       </div>

@@ -1,74 +1,74 @@
-import {
-  Monitor,
-  Smartphone,
-  Search,
-  Database,
-  Phone,
-  ChevronRight,
-  Layout,
-  Server,
-  PenTool
-} from "lucide-react";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 
 export default function HeroSection() {
-  const pills = [
-    { name: "Website Development", icon: Monitor },
-    { name: "Mobile App Development", icon: Smartphone },
-    { name: "SEO", icon: Search },
-    { name: "Backend Development", icon: Database },
-    { name: "UI/UX Design", icon: PenTool },
-    { name: "Frontend Development", icon: Layout },
-    { name: "Firebase", icon: Database },
-    { name: "Supabase", icon: Server },
+  const trustTech = [
+    "Flutter",
+    "Next.js",
+    "Firebase",
+    "Supabase",
+    "PostgreSQL",
+    "Django",
+    "Claude Code",
   ];
 
   return (
-    <section className="relative min-h-[90vh] flex flex-col justify-center items-center px-6 text-center pt-40 md:pt-20 bg-[var(--bg-primary)]">
-      <div className="absolute inset-0 max-w-3xl mx-auto opacity-10 pointer-events-none">
-        {/* Background elements if any */}
-      </div>
+    <section className="relative min-h-[90vh] flex flex-col justify-center items-center px-6 text-center pt-32 pb-16 bg-[var(--bg-primary)] overflow-hidden">
+      {/* Subtle Grid Background */}
+      <div className="absolute inset-0 bg-[url('/grid.svg')] bg-center [mask-image:linear-gradient(180deg,white,rgba(255,255,255,0))] opacity-5 pointer-events-none"></div>
+      
+      {/* Soft gradient orb */}
+      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-full max-w-2xl h-[300px] bg-gradient-to-r from-[var(--brand-primary)] to-[var(--brand-accent)] opacity-5 blur-[100px] rounded-full pointer-events-none"></div>
 
       <div className="relative z-10 max-w-4xl mx-auto flex flex-col items-center">
-        {/* Top Badge */}
-        <div className="flex items-center gap-2 px-4 py-1.5 rounded-full border border-[var(--border)] bg-white mb-4 shadow-sm">
-          <div className="w-2 h-2 rounded-full bg-[var(--brand-primary)]"></div>
-          <span className="text-xs text-[var(--text-secondary)] font-medium">Trusted by 5+ companies worldwide</span>
+        {/* Eyebrow */}
+        <div className="flex items-center gap-2 px-4 py-1.5 rounded-full bg-[var(--bg-secondary)] border border-[var(--border)] mb-6 shadow-sm">
+          <span className="text-xs font-semibold tracking-wider text-[var(--text-secondary)] uppercase">
+            Software Engineering • AI Automation • Digital Growth
+          </span>
         </div>
 
-        {/* Heading */}
-        <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[var(--text-primary)] leading-tight mb-6 tracking-tight">
-          Your Vision, Powered by Technology
+        {/* Main Heading */}
+        <h1 className="text-4xl md:text-5xl lg:text-[64px] font-bold text-[var(--text-primary)] leading-[1.1] mb-6 tracking-tight">
+          Build smarter software.<br className="hidden md:block" /> Automate more. Grow faster.
         </h1>
 
-        <p className="text-lg md:text-xl text-[var(--text-secondary)] font-light max-w-2xl leading-relaxed mb-5 text-center">
-          Your vision, powered by technology. Custom software, websites, and digital experiences tailored to your business.
+        {/* Description */}
+        <p className="text-lg md:text-xl text-[var(--text-secondary)] font-light max-w-3xl leading-relaxed mb-10 text-center">
+          Kamboh Tech Solutions designs and develops high-performance mobile applications, modern Next.js websites, reliable backend systems and intelligent business automation. We also help businesses improve search visibility through technically sound, results-focused SEO.
         </p>
 
-        {/* Pills */}
-        <div className="flex flex-wrap justify-center gap-3 max-w-4xl mb-6">
-          {pills.map((pill, index) => {
-            const Icon = pill.icon;
-            return (
-              <div
-                key={index}
-                className="flex items-center gap-2 px-5 py-2.5 rounded-full border border-[var(--border)] bg-white shadow-sm text-xs font-medium text-[var(--text-secondary)] hover:border-gray-300 transition-colors"
-              >
-                <Icon size={16} className="text-[var(--brand-secondary)] opacity-70" />
-                {pill.name}
-              </div>
-            );
-          })}
+        {/* CTAs */}
+        <div className="flex flex-col sm:flex-row items-center gap-4 mb-14">
+          <Link
+            href="/contact"
+            className="w-full sm:w-auto btn-primary shadow-lg hover:shadow-xl group"
+          >
+            Discuss Your Project
+            <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
+          </Link>
+          <Link
+            href="/services"
+            className="w-full sm:w-auto btn-ghost"
+          >
+            Explore Our Services
+          </Link>
         </div>
 
-        {/* CTA Button */}
-        <a
-          href="/contact"
-          className="flex items-center gap-3 px-8 py-4 rounded-full bg-[var(--brand-primary)] hover:bg-[var(--brand-primary-alt)] text-white font-medium text-base transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5"
-        >
-          <Phone size={20} className="text-white/80" />
-          Contact us for more details
-          <ChevronRight size={20} className="text-white/80" />
-        </a>
+        {/* Trust Line */}
+        <div className="flex flex-col items-center">
+          <p className="text-sm font-medium text-[var(--text-muted)] mb-4">Technologies we work with:</p>
+          <div className="flex flex-wrap justify-center gap-2 md:gap-4 max-w-3xl">
+            {trustTech.map((tech, index) => (
+              <div key={tech} className="flex items-center gap-2 md:gap-4">
+                <span className="text-sm font-semibold text-[var(--text-secondary)] tracking-wide">{tech}</span>
+                {index < trustTech.length - 1 && (
+                  <span className="w-1.5 h-1.5 rounded-full bg-[var(--border)] hidden md:block" />
+                )}
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   );
