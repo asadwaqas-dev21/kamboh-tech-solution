@@ -7,31 +7,31 @@ export default function ContactForm() {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [company, setCompany] = useState("");
+  const [website, setWebsite] = useState("");
   const [service, setService] = useState("");
+  const [stage, setStage] = useState("");
   const [budget, setBudget] = useState("");
+  const [timeline, setTimeline] = useState("");
   const [requirements, setRequirements] = useState("");
+  const [consent, setConsent] = useState(false);
   const [status, setStatus] = useState<{ kind: "idle" | "loading" | "success" | "error", message?: string }>({ kind: "idle" });
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
+    if (!consent) return;
     setStatus({ kind: "loading" });
 
     try {
       const res = await fetch("/api/send-email", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, company, service, budget, requirements }),
+        body: JSON.stringify({ name, email, company, website, service, stage, budget, timeline, requirements }),
       });
       const data = await res.json();
 
       if (res.ok && data.ok) {
         setStatus({ kind: "success" });
-        setName("");
-        setEmail("");
-        setCompany("");
-        setService("");
-        setBudget("");
-        setRequirements("");
+        window.location.href = '/thank-you';
       } else {
         setStatus({
           kind: "error",
@@ -46,14 +46,14 @@ export default function ContactForm() {
     }
   }
 
-  const inputClass = "w-full px-4 py-3.5 rounded-xl border border-gray-200 bg-white text-gray-900 placeholder:text-gray-400 focus:outline-none focus:border-[#0ea5e9] focus:ring-2 focus:ring-[#0ea5e9]/15 transition-all text-[15px]";
-  const labelClass = "block text-[11px] uppercase tracking-widest font-bold text-gray-500 mb-2.5";
+  const inputClass = "w-full px-4 py-3.5 rounded-xl border border-[var(--border)] bg-[#0F172A] text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none focus:border-[var(--primary)] focus:ring-2 focus:ring-[var(--primary)]/20 transition-all text-[15px]";
+  const labelClass = "block text-[11px] uppercase tracking-widest font-bold text-[var(--text-secondary)] mb-2.5";
 
   return (
     <form onSubmit={handleSubmit} className="space-y-6">
       <div className="grid sm:grid-cols-2 gap-6">
         <div>
-          <label htmlFor="name" className={labelClass}>Full Name</label>
+          <label htmlFor="name" className={labelClass}>Full Name *</label>
           <input
             id="name"
             type="text"
@@ -66,7 +66,7 @@ export default function ContactForm() {
           />
         </div>
         <div>
-          <label htmlFor="email" className={labelClass}>Work Email</label>
+          <label htmlFor="email" className={labelClass}>Work Email *</label>
           <input
             id="email"
             type="email"
@@ -80,22 +80,36 @@ export default function ContactForm() {
         </div>
       </div>
 
-      <div>
-        <label htmlFor="company" className={labelClass}>Company (Optional)</label>
-        <input
-          id="company"
-          type="text"
-          value={company}
-          onChange={(e) => setCompany(e.target.value)}
-          placeholder="Company name"
-          className={inputClass}
-          disabled={status.kind === "loading"}
-        />
+      <div className="grid sm:grid-cols-2 gap-6">
+        <div>
+          <label htmlFor="company" className={labelClass}>Company (Optional)</label>
+          <input
+            id="company"
+            type="text"
+            value={company}
+            onChange={(e) => setCompany(e.target.value)}
+            placeholder="Company name"
+            className={inputClass}
+            disabled={status.kind === "loading"}
+          />
+        </div>
+        <div>
+          <label htmlFor="website" className={labelClass}>Website or App URL (Optional)</label>
+          <input
+            id="website"
+            type="url"
+            value={website}
+            onChange={(e) => setWebsite(e.target.value)}
+            placeholder="https://"
+            className={inputClass}
+            disabled={status.kind === "loading"}
+          />
+        </div>
       </div>
 
       <div className="grid sm:grid-cols-2 gap-6">
         <div>
-          <label htmlFor="service" className={labelClass}>Service Needed</label>
+          <label htmlFor="service" className={labelClass}>Service Needed *</label>
           <div className="relative">
             <select
               id="service"
@@ -106,87 +120,133 @@ export default function ContactForm() {
               disabled={status.kind === "loading"}
             >
               <option value="" disabled hidden>Select a service</option>
-              <option value="Website Development">Website Development</option>
               <option value="Mobile App Development">Mobile App Development</option>
-              <option value="SEO">SEO</option>
-              <option value="Backend Development">Backend Development</option>
-              <option value="UI/UX Design">UI/UX Design</option>
+              <option value="Web Application Development">Web Application Development</option>
               <option value="Frontend Development">Frontend Development</option>
-              <option value="Firebase">Firebase</option>
-              <option value="Supabase">Supabase</option>
-              <option value="Other">Other</option>
+              <option value="Backend and API Integration">Backend and API Integration</option>
+              <option value="AI Automation">AI Automation</option>
+              <option value="Claude Code-Assisted Development">Claude Code-Assisted Development</option>
+              <option value="SEO">SEO</option>
+              <option value="Not Sure">Not Sure</option>
             </select>
-            <div className="absolute inset-y-0 right-4 flex items-center pointer-events-none text-gray-400">
-              <svg width="12" height="8" viewBox="0 0 12 8" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
-              </svg>
-            </div>
           </div>
         </div>
         <div>
-          <label htmlFor="budget" className={labelClass}>Budget Range</label>
+          <label htmlFor="stage" className={labelClass}>Project Stage *</label>
+          <div className="relative">
+            <select
+              id="stage"
+              required
+              value={stage}
+              onChange={(e) => setStage(e.target.value)}
+              className={`${inputClass} appearance-none cursor-pointer`}
+              disabled={status.kind === "loading"}
+            >
+              <option value="" disabled hidden>Select project stage</option>
+              <option value="Idea">Idea</option>
+              <option value="Planning">Planning</option>
+              <option value="Design Ready">Design Ready</option>
+              <option value="Existing Product">Existing Product</option>
+              <option value="Needs Debugging">Needs Debugging</option>
+              <option value="Ready for Deployment">Ready for Deployment</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      
+      <div className="grid sm:grid-cols-2 gap-6">
+        <div>
+          <label htmlFor="budget" className={labelClass}>Estimated Budget (Optional)</label>
           <div className="relative">
             <select
               id="budget"
-              required
               value={budget}
               onChange={(e) => setBudget(e.target.value)}
               className={`${inputClass} appearance-none cursor-pointer`}
               disabled={status.kind === "loading"}
             >
               <option value="" disabled hidden>Select a range</option>
-              <option value="< $1,000">&lt; $1,000</option>
-              <option value="$1,000 - $5,000">$1,000 - $5,000</option>
+              <option value="< $5,000">&lt; $5,000</option>
               <option value="$5,000 - $10,000">$5,000 - $10,000</option>
-              <option value="$10,000+">$10,000+</option>
+              <option value="$10,000 - $20,000">$10,000 - $20,000</option>
+              <option value="$20,000+">$20,000+</option>
             </select>
-            <div className="absolute inset-y-0 right-4 flex items-center pointer-events-none text-gray-400">
-              <svg width="12" height="8" viewBox="0 0 12 8" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
-              </svg>
-            </div>
+          </div>
+        </div>
+        <div>
+          <label htmlFor="timeline" className={labelClass}>Preferred Timeline (Optional)</label>
+          <div className="relative">
+            <select
+              id="timeline"
+              value={timeline}
+              onChange={(e) => setTimeline(e.target.value)}
+              className={`${inputClass} appearance-none cursor-pointer`}
+              disabled={status.kind === "loading"}
+            >
+              <option value="" disabled hidden>Select a timeline</option>
+              <option value="As soon as possible">As soon as possible</option>
+              <option value="Within 1 month">Within 1 month</option>
+              <option value="1-3 months">1-3 months</option>
+              <option value="3+ months">3+ months</option>
+            </select>
           </div>
         </div>
       </div>
 
       <div>
-        <label htmlFor="requirements" className={labelClass}>Tell us about your project</label>
+        <label htmlFor="requirements" className={labelClass}>Project Details *</label>
         <textarea
           id="requirements"
           required
           value={requirements}
           onChange={(e) => setRequirements(e.target.value)}
-          placeholder="What are you building, and what's the goal?"
-          rows={4}
+          placeholder="Tell us what you are building, what is currently slowing you down, and what outcome you want."
+          rows={5}
           className={inputClass + " resize-none leading-relaxed"}
           disabled={status.kind === "loading"}
         />
       </div>
 
+      <div className="flex items-start mb-6">
+        <div className="flex items-center h-5">
+          <input
+            id="consent"
+            type="checkbox"
+            required
+            checked={consent}
+            onChange={(e) => setConsent(e.target.checked)}
+            className="w-4 h-4 rounded border-[var(--border)] bg-[#0F172A] text-[var(--primary)] focus:ring-[var(--primary)] focus:ring-offset-0"
+          />
+        </div>
+        <label htmlFor="consent" className="ml-2 text-sm text-[var(--text-secondary)]">
+          I consent to Kamboh Tech Solutions processing my information to respond to this inquiry.
+        </label>
+      </div>
+
       {status.kind === "success" && (
-        <div className="flex items-start gap-3 p-4 rounded-xl bg-green-50 border border-green-200">
-          <CheckCircle2 size={20} className="text-green-600 shrink-0 mt-0.5" />
+        <div className="flex items-start gap-3 p-4 rounded-xl bg-green-900/20 border border-green-500/30">
+          <CheckCircle2 size={20} className="text-green-500 shrink-0 mt-0.5" />
           <div>
-            <p className="text-sm font-semibold text-green-800">Message sent successfully!</p>
-            <p className="text-sm text-green-700 mt-1">Thanks for reaching out. We&apos;ll get back to you within 24 hours.</p>
+            <p className="text-sm font-semibold text-green-400">Message sent successfully!</p>
+            <p className="text-sm text-green-500/80 mt-1">Thanks for reaching out. We&apos;ll get back to you within 1 business day.</p>
           </div>
         </div>
       )}
 
       {status.kind === "error" && (
-        <div className="flex items-start gap-3 p-4 rounded-xl bg-red-50 border border-red-200">
-          <AlertCircle size={20} className="text-red-600 shrink-0 mt-0.5" />
+        <div className="flex items-start gap-3 p-4 rounded-xl bg-red-900/20 border border-red-500/30">
+          <AlertCircle size={20} className="text-red-500 shrink-0 mt-0.5" />
           <div>
-            <p className="text-sm font-semibold text-red-800">Could not send</p>
-            <p className="text-sm text-red-700 mt-1">{status.message}</p>
+            <p className="text-sm font-semibold text-red-400">Could not send</p>
+            <p className="text-sm text-red-500/80 mt-1">{status.message}</p>
           </div>
         </div>
       )}
 
       <button
         type="submit"
-        disabled={status.kind === "loading"}
-        className="w-full py-4 rounded-xl bg-[#0ea5e9] hover:bg-[#0284c7] text-white font-medium flex items-center justify-center gap-2 transition-colors disabled:opacity-70 shadow-[0_4px_14px_0_rgba(14,165,233,0.39)] text-[15px]"
+        disabled={status.kind === "loading" || !consent}
+        className="w-full py-4 rounded-xl bg-[var(--primary)] hover:bg-blue-700 text-white font-medium flex items-center justify-center gap-2 transition-colors disabled:opacity-50 shadow-lg shadow-blue-500/20 text-[15px]"
       >
         {status.kind === "loading" ? (
           <>
@@ -195,15 +255,11 @@ export default function ContactForm() {
           </>
         ) : (
           <>
-            Send message
+            Send Project Details
             <Send size={16} className="-mr-1 mt-0.5" />
           </>
         )}
       </button>
-      
-      <p className="text-center text-[11px] font-bold text-gray-400 mt-6 uppercase tracking-widest font-mono">
-        No obligation. We reply within 1 business day.
-      </p>
     </form>
   );
 }

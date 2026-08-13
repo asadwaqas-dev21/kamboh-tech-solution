@@ -3,6 +3,7 @@ import { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Insights & Engineering Blog | Kamboh Tech Solutions',
   description: 'Technical insights on Next.js, Flutter, Firebase, Claude Code, Automation and SEO.',
+  robots: { index: false, follow: false },
 };
 
 export default function Page() {

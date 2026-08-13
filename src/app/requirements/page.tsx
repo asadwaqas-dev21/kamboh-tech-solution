@@ -1,6 +1,4 @@
 import type { Metadata } from "next";
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
 import RequirementsForm from "@/components/RequirementsForm";
 
 export const metadata: Metadata = {
@@ -12,8 +10,7 @@ export const metadata: Metadata = {
 export default function RequirementsPage() {
   return (
     <>
-      <Navbar />
-      <main className="bg-white pt-32 pb-24 px-6">
+      <div className="bg-white pt-32 pb-24 px-6">
         <div className="max-w-3xl mx-auto">
           {/* Header */}
           <div className="text-center mb-14">
@@ -31,8 +28,7 @@ export default function RequirementsPage() {
             <RequirementsForm />
           </div>
         </div>
-      </main>
-      <Footer />
+      </div>
     </>
   );
 }

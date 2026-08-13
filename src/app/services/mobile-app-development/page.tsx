@@ -3,6 +3,7 @@ import { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Flutter Mobile App Development Services | Kamboh Tech Solutions',
   description: 'Build a professional Android and iOS application with Flutter, Firebase, Supabase, API integrations and deployment support.',
+  robots: { index: false, follow: false },
 };
 
 export default function Page() {

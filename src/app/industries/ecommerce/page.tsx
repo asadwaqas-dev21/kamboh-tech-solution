@@ -3,6 +3,7 @@ import { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'E-commerce Development Solutions | Kamboh Tech Solutions',
   description: 'Product catalogues, customer applications, payment integrations, and order management dashboards.',
+  robots: { index: false, follow: false },
 };
 
 export default function Page() {

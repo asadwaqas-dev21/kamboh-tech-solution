@@ -3,6 +3,7 @@ import { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Frontend Development Services | Next.js & React',
   description: 'Responsive frontend development using Next.js and React, including reusable components, dashboard interfaces and design implementation.',
+  robots: { index: false, follow: false },
 };
 
 export default function Page() {

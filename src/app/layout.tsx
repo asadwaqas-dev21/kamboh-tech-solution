@@ -9,11 +9,15 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Mobile App, Web & AI Automation Company | Kamboh Tech Solutions",
+  metadataBase: new URL("https://kambtech.site"),
+  alternates: {
+    canonical: "https://kambtech.site",
+  },
+  title: "Software & AI Automation Company | Kamboh Tech Solutions",
   description: "Kamboh Tech Solutions develops mobile apps, Next.js websites, backend systems, AI automation and SEO solutions for startups and growing businesses.",
   keywords: ["Mobile App Development", "Next.js Web Development", "AI Automation", "Backend Development", "SEO", "Flutter", "Supabase"],
   openGraph: {
-    title: "Mobile App, Web & AI Automation Company | Kamboh Tech Solutions",
+    title: "Software & AI Automation Company | Kamboh Tech Solutions",
     description: "Kamboh Tech Solutions develops mobile apps, Next.js websites, backend systems, AI automation and SEO solutions for startups and growing businesses.",
     type: "website",
     images: ["/opengraph-image.png"],
@@ -25,6 +29,9 @@ export const metadata: Metadata = {
   },
 };
 
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -33,7 +40,11 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${inter.variable} h-full`}>
       <body suppressHydrationWarning className="min-h-full flex flex-col bg-[var(--bg-primary)] text-[var(--text-primary)] antialiased">
-        {children}
+        <Navbar />
+        <main className="flex-grow">
+          {children}
+        </main>
+        <Footer />
       </body>
     </html>
   );

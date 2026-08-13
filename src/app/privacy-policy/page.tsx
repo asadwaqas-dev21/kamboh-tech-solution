@@ -1,43 +1,41 @@
 import type { Metadata } from "next";
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
+
 
 export const metadata: Metadata = {
-  title: "Privacy Policy — GrowWithNextify",
+  title: "Privacy Policy — Kamboh Tech Solutions",
   description:
-    "Privacy Policy for GrowWithNextify — how we collect, use, and protect your personal data.",
+    "Privacy Policy for Kamboh Tech Solutions — how we collect, use, and protect your personal data.",
 };
 
 export default function PrivacyPolicyPage() {
   return (
     <>
-      <Navbar />
-      <main className="bg-white pt-32 pb-20 px-6">
+      <div className="bg-white pt-32 pb-20 px-6">
         <div className="max-w-3xl mx-auto">
           {/* Header */}
           <div className="text-center mb-14">
             <span className="section-label mb-4 inline-flex">Legal</span>
-            <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-gray-900 mt-4 mb-3">
+            <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-[var(--text-primary)] mt-4 mb-3">
               Privacy Policy
             </h1>
-            <p className="text-sm text-gray-500">
+            <p className="text-sm text-[var(--text-secondary)]">
               Last updated: May 23, 2026
             </p>
           </div>
 
           {/* Body */}
-          <div className="prose-content space-y-10 text-gray-700 leading-relaxed">
+          <div className="prose-content space-y-10 text-[var(--text-secondary)] font-light leading-relaxed">
             <section>
               <p className="text-base">
-                GrowWithNextify (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) is committed to protecting your privacy.
+                Kamboh Technologies Private Limited (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) is committed to protecting your privacy.
                 This Privacy Policy explains how we collect, use, store, and disclose
                 information about you when you visit our website, contact us, or use our
-                marketing services.
+                software development, digital automation, and SEO services.
               </p>
             </section>
 
             <section>
-              <h2 className="text-xl font-bold text-gray-900 mb-3">1. Information We Collect</h2>
+              <h2 className="text-xl font-bold text-[var(--text-primary)] mb-3">1. Information We Collect</h2>
               <p>We collect the following types of information:</p>
               <ul className="list-disc pl-6 mt-3 space-y-2">
                 <li><strong>Contact information</strong> — name, email, phone number, and company name when you submit a form or book a strategy call.</li>
@@ -48,10 +46,10 @@ export default function PrivacyPolicyPage() {
             </section>
 
             <section>
-              <h2 className="text-xl font-bold text-gray-900 mb-3">2. How We Use Your Information</h2>
+              <h2 className="text-xl font-bold text-[var(--text-primary)] mb-3">2. How We Use Your Information</h2>
               <p>We use the information we collect to:</p>
               <ul className="list-disc pl-6 mt-3 space-y-2">
-                <li>Respond to your inquiries and deliver our SEO, AEO, and performance marketing services.</li>
+                <li>Respond to your inquiries and deliver our software development, automation, and digital growth services.</li>
                 <li>Send strategy reports, proposals, and service-related communications.</li>
                 <li>Improve our website, content, and service offerings.</li>
                 <li>Comply with legal obligations and prevent fraud or misuse.</li>
@@ -156,8 +154,7 @@ export default function PrivacyPolicyPage() {
             </section>
           </div>
         </div>
-      </main>
-      <Footer />
+      </div>
     </>
   );
 }

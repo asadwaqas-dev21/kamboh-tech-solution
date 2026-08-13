@@ -3,6 +3,7 @@ import { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Tech Solutions for Local Service Businesses | Kamboh Tech Solutions',
   description: 'Booking websites, mobile applications, and lead-management workflows for cleaning companies, movers, plumbers and service providers.',
+  robots: { index: false, follow: false },
 };
 
 export default function Page() {

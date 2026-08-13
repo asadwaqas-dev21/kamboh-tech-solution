@@ -3,6 +3,7 @@ import { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'AI Workflow Automation Services | Kamboh Tech Solutions',
   description: 'Automate repetitive business processes, customer communication, lead handling and internal workflows with connected AI-powered solutions.',
+  robots: { index: false, follow: false },
 };
 
 export default function Page() {

@@ -3,6 +3,7 @@ import { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Restaurant Tech & Ordering Systems | Kamboh Tech Solutions',
   description: 'Ordering applications, menus, booking systems, customer notifications, and delivery workflows.',
+  robots: { index: false, follow: false },
 };
 
 export default function Page() {

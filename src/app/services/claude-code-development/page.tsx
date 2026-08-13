@@ -3,6 +3,7 @@ import { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Claude Code Development & Automation Services',
   description: 'Claude Code setup, codebase onboarding, feature development, bug fixing, refactoring, testing and development workflow automation.',
+  robots: { index: false, follow: false },
 };
 
 export default function Page() {

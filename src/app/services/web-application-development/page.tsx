@@ -3,6 +3,7 @@ import { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Next.js Web Development Company | Kamboh Tech Solutions',
   description: 'Professional Next.js web development for business websites, portals, dashboards, booking systems and scalable web applications.',
+  robots: { index: false, follow: false },
 };
 
 export default function Page() {

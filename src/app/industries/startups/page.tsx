@@ -3,6 +3,7 @@ import { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Startup MVP & App Development | Kamboh Tech Solutions',
   description: 'MVP planning, frontend development, mobile applications, and backend integration for startups.',
+  robots: { index: false, follow: false },
 };
 
 export default function Page() {

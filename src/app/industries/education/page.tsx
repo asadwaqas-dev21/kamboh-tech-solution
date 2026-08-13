@@ -3,6 +3,7 @@ import { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'EdTech & Education App Development | Kamboh Tech Solutions',
   description: 'Learning applications, courses, student dashboards, and role-based access systems.',
+  robots: { index: false, follow: false },
 };
 
 export default function Page() {

@@ -3,6 +3,7 @@ import { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'SEO Services for Growing Businesses | Kamboh Tech Solutions',
   description: 'Improve technical performance, website structure, content relevance and organic search visibility with practical SEO services.',
+  robots: { index: false, follow: false },
 };
 
 export default function Page() {

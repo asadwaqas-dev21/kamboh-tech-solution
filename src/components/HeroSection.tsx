@@ -16,7 +16,7 @@ export default function HeroSection() {
     <section className="relative min-h-[90vh] flex flex-col justify-center items-center px-6 text-center pt-32 pb-16 bg-[var(--bg-primary)] overflow-hidden">
       {/* Subtle Grid Background */}
       <div className="absolute inset-0 bg-[url('/grid.svg')] bg-center [mask-image:linear-gradient(180deg,white,rgba(255,255,255,0))] opacity-5 pointer-events-none"></div>
-      
+
       {/* Soft gradient orb */}
       <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-full max-w-2xl h-[300px] bg-gradient-to-r from-[var(--brand-primary)] to-[var(--brand-accent)] opacity-5 blur-[100px] rounded-full pointer-events-none"></div>
 
@@ -35,7 +35,7 @@ export default function HeroSection() {
 
         {/* Description */}
         <p className="text-lg md:text-xl text-[var(--text-secondary)] font-light max-w-3xl leading-relaxed mb-10 text-center">
-          Kamboh Tech Solutions designs and develops high-performance mobile applications, modern Next.js websites, reliable backend systems and intelligent business automation. We also help businesses improve search visibility through technically sound, results-focused SEO.
+          Kamboh Tech Solutions helps you build smarter software and automate more of your business operations so you can grow faster. We design and develop high-performance mobile applications, modern Next.js websites, reliable backend systems, and technically sound, results-focused SEO.
         </p>
 
         {/* CTAs */}

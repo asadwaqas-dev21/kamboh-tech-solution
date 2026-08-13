@@ -3,6 +3,7 @@ import { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Backend & API Development Services | Kamboh Tech Solutions',
   description: 'Backend and API development using Firebase, Supabase, PostgreSQL and Django REST Framework for mobile and web applications.',
+  robots: { index: false, follow: false },
 };
 
 export default function Page() {
