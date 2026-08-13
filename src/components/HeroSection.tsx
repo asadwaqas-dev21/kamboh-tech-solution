@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 
 export default function HeroSection() {
@@ -13,7 +14,15 @@ export default function HeroSection() {
   ];
 
   return (
-    <section className="relative min-h-[90vh] flex flex-col justify-center items-center px-6 text-center pt-32 pb-16 bg-[var(--bg-primary)] overflow-hidden">
+    <section className="relative min-h-[90vh] flex flex-col justify-center items-center px-6 text-center pt-32 pb-16 overflow-hidden bg-white">
+      {/* Background Image */}
+      <Image
+        src="/images/hero-bg.jpg"
+        alt="Abstract Background"
+        fill
+        className="object-cover opacity-40 z-0 pointer-events-none"
+        priority
+      />
       {/* Subtle Grid Background */}
       <div className="absolute inset-0 bg-[url('/grid.svg')] bg-center [mask-image:linear-gradient(180deg,white,rgba(255,255,255,0))] opacity-5 pointer-events-none"></div>
 
