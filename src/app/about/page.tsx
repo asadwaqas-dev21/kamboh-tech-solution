@@ -57,14 +57,15 @@ export default function AboutPage() {
         title="A practical technology partner for growing businesses."
         description="We build mobile applications, modern web experiences, connected systems, and automation around real business needs."
       >
-        <div className="relative aspect-square md:aspect-video lg:aspect-square rounded-2xl overflow-hidden bg-[var(--bg-secondary)] border border-[var(--border)] shadow-2xl flex items-center justify-center p-8">
-            <div className="grid grid-cols-2 gap-4 w-full h-full opacity-80">
-              <div className="bg-[#0F172A] rounded-xl border border-[var(--border)]/30 animate-pulse"></div>
-              <div className="bg-[var(--primary)]/20 rounded-xl border border-[var(--border)]/30"></div>
-              <div className="bg-[#0F172A] rounded-xl border border-[var(--border)]/30 row-span-2"></div>
-              <div className="bg-cyan-500/10 rounded-xl border border-[var(--border)]/30"></div>
-              <div className="bg-[#0F172A] rounded-xl border border-[var(--border)]/30"></div>
-            </div>
+        <div className="relative aspect-square md:aspect-video lg:aspect-square rounded-2xl overflow-hidden bg-[var(--bg-secondary)] border border-[var(--border)] shadow-2xl flex items-center justify-center">
+            <Image
+              src="/images/about-dashboard.jpg"
+              alt="Modern Software Dashboard"
+              fill
+              className="object-cover opacity-90"
+              sizes="(max-width: 768px) 100vw, 50vw"
+              priority
+            />
             <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
               <div className="px-6 py-3 bg-[var(--bg-primary)]/90 backdrop-blur border border-[var(--border)] rounded-full shadow-xl">
                  <span className="text-[var(--primary)] font-semibold tracking-wide uppercase text-sm">Flutter • Next.js • Firebase • PostgreSQL</span>
