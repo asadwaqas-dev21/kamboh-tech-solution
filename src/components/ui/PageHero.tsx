@@ -26,7 +26,7 @@ export function PageHero({
           {/* Text Content */}
           <div className="max-w-2xl">
             {eyebrow && (
-              <div className="inline-flex items-center px-3 py-1 rounded-full bg-[var(--primary)]/10 text-[var(--primary)] text-sm font-medium mb-6">
+              <div className="inline-flex items-center px-3 py-1 rounded-full bg-[var(--brand-primary)]/10 text-[var(--brand-primary)] text-sm font-medium mb-6">
                 {eyebrow}
               </div>
             )}
@@ -41,7 +41,7 @@ export function PageHero({
               {primaryCta && (
                 <Link
                   href={primaryCta.href}
-                  className="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-[var(--primary)] text-white font-medium hover:bg-blue-700 transition-colors shadow-lg shadow-blue-500/20"
+                  className="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-[var(--brand-primary)] text-white font-medium hover:bg-blue-700 transition-colors shadow-lg shadow-blue-500/20"
                 >
                   {primaryCta.label}
                 </Link>

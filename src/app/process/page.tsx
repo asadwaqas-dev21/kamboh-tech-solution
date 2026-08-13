@@ -2,6 +2,7 @@ import { Metadata } from 'next';
 import { PageHero } from '@/components/ui/PageHero';
 import { Timeline } from '@/components/ui/Timeline';
 import { BentoCard } from '@/components/ui/BentoCard';
+import Image from 'next/image';
 
 export const metadata: Metadata = {
   title: 'Our Software Development Process | Kamboh Tech Solutions',
@@ -106,21 +107,15 @@ export default function ProcessPage() {
         description="Good software delivery requires shared expectations, visible progress, realistic priorities, and testing before launch."
         primaryCta={{ label: "Start With Discovery", href: "/contact" }}
       >
-        <div className="relative aspect-square md:aspect-video lg:aspect-square rounded-2xl overflow-hidden bg-[#0A1628] border border-[var(--border)] shadow-2xl flex items-center justify-center p-8">
-            <div className="flex flex-col space-y-4 w-full h-full justify-center">
-              <div className="h-2 w-full bg-[#0F172A] rounded overflow-hidden">
-                <div className="h-full bg-[var(--primary)] w-[15%]"></div>
-              </div>
-              <div className="h-2 w-full bg-[#0F172A] rounded overflow-hidden">
-                <div className="h-full bg-[var(--primary)] w-[40%]"></div>
-              </div>
-              <div className="h-2 w-full bg-[#0F172A] rounded overflow-hidden">
-                <div className="h-full bg-[var(--primary)] w-[65%]"></div>
-              </div>
-              <div className="h-2 w-full bg-[#0F172A] rounded overflow-hidden">
-                <div className="h-full bg-cyan-400 w-[90%] shadow-[0_0_15px_rgba(34,211,238,0.5)]"></div>
-              </div>
-            </div>
+        <div className="relative aspect-square md:aspect-video lg:aspect-square rounded-2xl overflow-hidden bg-[#0A1628] border border-[var(--border)] shadow-2xl flex items-center justify-center">
+            <Image
+              src="/images/process-visual.jpg"
+              alt="Software Development Process Workflow"
+              fill
+              className="object-cover opacity-90"
+              sizes="(max-width: 768px) 100vw, 50vw"
+              priority
+            />
         </div>
       </PageHero>
 
@@ -154,7 +149,7 @@ export default function ProcessPage() {
         </h2>
         <a
           href="/contact"
-          className="inline-flex items-center justify-center px-8 py-4 rounded-xl bg-[var(--primary)] text-white font-medium hover:bg-blue-700 transition-colors shadow-lg shadow-blue-500/20 text-lg"
+          className="inline-flex items-center justify-center px-8 py-4 rounded-xl bg-[var(--brand-primary)] text-white font-medium hover:bg-blue-700 transition-colors shadow-lg shadow-blue-500/20 text-lg"
         >
           Book a Project Discussion
         </a>

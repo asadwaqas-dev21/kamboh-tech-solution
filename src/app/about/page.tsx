@@ -68,7 +68,7 @@ export default function AboutPage() {
             />
             <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
               <div className="px-6 py-3 bg-[var(--bg-primary)]/90 backdrop-blur border border-[var(--border)] rounded-full shadow-xl">
-                 <span className="text-[var(--primary)] font-semibold tracking-wide uppercase text-sm">Flutter • Next.js • Firebase • PostgreSQL</span>
+                 <span className="text-[var(--brand-primary)] font-semibold tracking-wide uppercase text-sm">Flutter • Next.js • Firebase • PostgreSQL</span>
               </div>
             </div>
         </div>
@@ -142,7 +142,7 @@ export default function AboutPage() {
         <div className="max-w-4xl mx-auto grid sm:grid-cols-2 md:grid-cols-3 gap-4">
           {capabilities.map((cap, idx) => (
             <div key={idx} className="bg-[#0F172A] border border-[var(--border)]/30 rounded-xl p-4 flex items-center">
-              <svg className="w-5 h-5 text-[var(--primary)] mr-3 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <svg className="w-5 h-5 text-[var(--brand-primary)] mr-3 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
               </svg>
               <span className="text-slate-300 text-sm font-medium">{cap}</span>
@@ -158,10 +158,14 @@ export default function AboutPage() {
           eyebrow="Founder"
           description="Asad works across Flutter mobile development, Next.js frontend development, Firebase, Supabase, PostgreSQL, REST API integration, debugging, deployment, and Google Play publishing. He also has foundational experience with Python, Django, and Django REST Framework."
         >
-          <div className="aspect-square bg-[#0F172A] rounded-xl flex items-center justify-center text-slate-500 overflow-hidden relative">
-            {/* Ideally replace with real photograph */}
-            <div className="absolute inset-0 opacity-20 bg-gradient-to-tr from-[var(--primary)] to-cyan-400"></div>
-            <span className="z-10 font-semibold tracking-widest uppercase">Professional Photo</span>
+          <div className="aspect-square rounded-xl overflow-hidden relative bg-[var(--bg-primary)]">
+            <Image
+              src="/asad.png"
+              alt="Asad Waqas - Founder"
+              fill
+              className="object-cover"
+              sizes="(max-width: 768px) 100vw, 50vw"
+            />
           </div>
         </FeatureBlock>
       </section>
@@ -181,7 +185,7 @@ export default function AboutPage() {
         </h2>
         <a
           href="/contact"
-          className="inline-flex items-center justify-center px-8 py-4 rounded-xl bg-[var(--primary)] text-white font-medium hover:bg-blue-700 transition-colors shadow-lg shadow-blue-500/20 text-lg"
+          className="inline-flex items-center justify-center px-8 py-4 rounded-xl bg-[var(--brand-primary)] text-white font-medium hover:bg-blue-700 transition-colors shadow-lg shadow-blue-500/20 text-lg"
         >
           Meet With Our Team
         </a>

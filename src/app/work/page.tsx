@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import { PageHero } from '@/components/ui/PageHero';
 import { ProjectGallery } from '@/components/ProjectGallery';
+import Image from 'next/image';
 
 export const metadata: Metadata = {
   title: 'Mobile & Web Development Projects | Kamboh Tech Solutions',
@@ -16,25 +17,15 @@ export default function WorkPage() {
         description="Our work includes mobile applications, management systems, operational tools, frontend experiences, backend integrations, and deployment support."
         primaryCta={{ label: "Discuss a Similar Project", href: "/contact" }}
       >
-        <div className="relative aspect-square md:aspect-video lg:aspect-square rounded-2xl overflow-hidden bg-[#0F172A] border border-[var(--border)] shadow-2xl flex items-center justify-center p-4">
-          <div className="grid grid-cols-2 grid-rows-2 gap-4 w-full h-full opacity-70">
-            {/* App Mockups */}
-            <div className="bg-[#1E293B] border border-[var(--border)]/30 rounded-xl overflow-hidden shadow-inner flex flex-col">
-               <div className="h-4 bg-[var(--bg-secondary)] border-b border-[var(--border)]/20"></div>
-               <div className="flex-grow bg-slate-800/50 m-2 rounded"></div>
-            </div>
-            <div className="bg-[var(--primary)]/10 border border-[var(--primary)]/30 rounded-xl overflow-hidden shadow-inner flex flex-col">
-               <div className="h-4 bg-[var(--primary)]/20 border-b border-[var(--border)]/20"></div>
-               <div className="flex-grow bg-[var(--primary)]/5 m-2 rounded"></div>
-            </div>
-            <div className="bg-cyan-900/20 border border-cyan-500/30 rounded-xl overflow-hidden shadow-inner flex flex-col col-span-2">
-               <div className="h-4 bg-cyan-900/40 border-b border-cyan-500/20"></div>
-               <div className="flex-grow flex space-x-2 m-2">
-                  <div className="w-1/4 h-full bg-cyan-900/30 rounded"></div>
-                  <div className="w-3/4 h-full bg-cyan-900/30 rounded"></div>
-               </div>
-            </div>
-          </div>
+        <div className="relative aspect-square md:aspect-video lg:aspect-square rounded-2xl overflow-hidden bg-[#0F172A] border border-[var(--border)] shadow-2xl flex items-center justify-center">
+            <Image
+              src="/images/work-visual.jpg"
+              alt="Mobile and Web Application Projects"
+              fill
+              className="object-cover opacity-90"
+              sizes="(max-width: 768px) 100vw, 50vw"
+              priority
+            />
         </div>
       </PageHero>
 
@@ -52,7 +43,7 @@ export default function WorkPage() {
         </h2>
         <a
           href="/contact"
-          className="inline-flex items-center justify-center px-8 py-4 rounded-xl bg-[var(--primary)] text-white font-medium hover:bg-blue-700 transition-colors shadow-lg shadow-blue-500/20 text-lg"
+          className="inline-flex items-center justify-center px-8 py-4 rounded-xl bg-[var(--brand-primary)] text-white font-medium hover:bg-blue-700 transition-colors shadow-lg shadow-blue-500/20 text-lg"
         >
           Discuss Your Project
         </a>

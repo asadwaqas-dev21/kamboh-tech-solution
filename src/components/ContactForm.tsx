@@ -46,7 +46,7 @@ export default function ContactForm() {
     }
   }
 
-  const inputClass = "w-full px-4 py-3.5 rounded-xl border border-[var(--border)] bg-[#0F172A] text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none focus:border-[var(--primary)] focus:ring-2 focus:ring-[var(--primary)]/20 transition-all text-[15px]";
+  const inputClass = "w-full px-4 py-3.5 rounded-xl border border-[var(--border)] bg-white text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none focus:border-[var(--brand-primary)] focus:ring-2 focus:ring-[var(--brand-primary)]/20 transition-all text-[15px]";
   const labelClass = "block text-[11px] uppercase tracking-widest font-bold text-[var(--text-secondary)] mb-2.5";
 
   return (
@@ -215,7 +215,7 @@ export default function ContactForm() {
             required
             checked={consent}
             onChange={(e) => setConsent(e.target.checked)}
-            className="w-4 h-4 rounded border-[var(--border)] bg-[#0F172A] text-[var(--primary)] focus:ring-[var(--primary)] focus:ring-offset-0"
+            className="w-4 h-4 rounded border-[var(--border)] bg-white text-[var(--brand-primary)] focus:ring-[var(--brand-primary)] focus:ring-offset-0"
           />
         </div>
         <label htmlFor="consent" className="ml-2 text-sm text-[var(--text-secondary)]">
@@ -246,7 +246,7 @@ export default function ContactForm() {
       <button
         type="submit"
         disabled={status.kind === "loading" || !consent}
-        className="w-full py-4 rounded-xl bg-[var(--primary)] hover:bg-blue-700 text-white font-medium flex items-center justify-center gap-2 transition-colors disabled:opacity-50 shadow-lg shadow-blue-500/20 text-[15px]"
+        className="w-full py-4 rounded-xl bg-[var(--brand-primary)] hover:bg-blue-700 text-white font-medium flex items-center justify-center gap-2 transition-colors disabled:opacity-50 shadow-lg shadow-blue-500/20 text-[15px]"
       >
         {status.kind === "loading" ? (
           <>
