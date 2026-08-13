@@ -20,7 +20,7 @@ export function PageHero({
   children
 }: PageHeroProps) {
   return (
-    <section className="pt-32 pb-24 md:pt-40 md:pb-32 px-6">
+    <section className="pt-24 pb-16 md:pt-32 md:pb-24 px-6">
       <div className="max-w-7xl mx-auto">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-8 items-center">
           {/* Text Content */}
