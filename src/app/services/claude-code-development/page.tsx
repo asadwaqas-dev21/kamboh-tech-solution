@@ -4,6 +4,7 @@ import { BentoCard } from '@/components/ui/BentoCard';
 import Image from 'next/image';
 
 export const metadata: Metadata = {
+  //changes done 
   title: 'Claude Code Development | Kamboh Tech Solutions',
   description: 'Accelerate your software development lifecycle using cutting-edge AI coding assistants like Claude.',
 };
